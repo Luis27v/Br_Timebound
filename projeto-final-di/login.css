@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap');
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background-color: #EDE4D3;
+      background-image: url('assets/background.webp');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+      color: #1E1B18;
+      font-family: 'Merriweather', Georgia, serif;
+    }
+    .site-logo{
+        width: 72px;
+        height: 72px;
+        object-fit: contain;
+        margin-bottom: 12px;
+    }
+    .join-btn{
+        background: #991400;
+        background: linear-gradient(120deg, rgb(116, 33, 21) 0%, rgba(153, 20, 0, 1) 100%);
+        color:#EDE4D3;
+        cursor: pointer;
+        transition: 0.3s;
+        padding: 8px;
+        border-radius: 5px;
+        border-style: none;
+    }
+    .join-btn:hover{
+        background: linear-gradient(120deg, #6d251a, #3a0c05);
+        color: #EDE4D3;
+    }
+    .form-label {
+      margin: 0 0 20px;
+      font-size: 1.35rem;
+      font-weight: 500;
+      border-color: 1px solid #1E1B18;
+      font-family: 'Merriweather', Georgia, serif;
+      text-align: center;
+    }
+
+    .login-card {
+      width: 100%;
+      background-color: #F7F1E4;
+      border: 1px solid #1E1B18;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 8px 24px rgba(43, 33, 24, 0.12);
+    }
+
+    .form-check-input{
+      border: 1px solid #1E1B18;  
+    }
+
+    .login-card{
+        color: #F7F1E4;
+        border-radius: 8px;
+        padding: 20px;
+    }
+
+    .login-page-text{
+            color: #1E1B18;
+            font-size: 34px;
+            font-weight: 500px;
+            font-family: 'Merriweather', Georgia, serif;
+        }
