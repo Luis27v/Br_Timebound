@@ -4,16 +4,79 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Brazil Timebound | Arquivo Histórico Brasil Sec. XX</title>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
   <link rel = "stylesheet" href="style2.css">
-  <link rel = "stylesheet" href="fonts.css">
+
+  <link rel = "stylesheet" href="projeto-final-di/fonts.css">
+
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
 </head>
 <body>
+
   <header>
-    <header-p>
-    <h1>Brazil Timebound</h1>
-    <h3>Arquivo histórico brasileiro do século XX</h3>
-  </header-p>
-   
+
+    <div class="header-left">
+<button
+  type="button"
+  class="btn btn-outline-secondary btn-dots"
+  data-bs-toggle="offcanvas"
+  data-bs-target="#guiaLateral"
+  aria-controls="guiaLateral"
+  aria-label="Abrir guia lateral"
+>
+  &#8942;
+</button>
+
+<div
+  class="offcanvas offcanvas-start guia-lateral"
+  tabindex="-1"
+  id="guiaLateral"
+  aria-labelledby="guiaLateralTitulo"
+>
+  <div class="offcanvas-header border-bottom">
+    <h5 class="offcanvas-title fw-bold" id="guiaLateralTitulo">Guia Rápido</h5>
+    <button
+      type="button"
+      class="btn-close"
+      data-bs-dismiss="offcanvas"
+      aria-label="Fechar guia"
+    ></button>
+  </div>
+
+  <div class="offcanvas-body">
+    <p class="text-secondary small mb-3">
+      Resumo rápido das opções e atalhos desta tela.
+    </p>
+
+    <ul class="list-group list-group-flush">
+      <li class="list-group-item px-0">
+        <a href="#sec-contraste" class="text-decoration-none">Contraste Visual (WCAG)</a>
+      </li>
+      <li class="list-group-item px-0">
+        <a href="#atalhos" class="text-decoration-none">Atalhos de teclado</a>
+      </li>
+      <li class="list-group-item px-0">
+        <a href="#ajuda" class="text-decoration-none">Central de ajuda</a>
+      </li>
+    </ul>
+  </div>
+</div>
+
+    <div class="header-title">
+  <div class="d-flex align-items-center gap-2">
+    <h1 class="mb-0">Brazil Timebound</h1>
+    <img src="projeto-final-di/assets/compass.png" alt="Logo Brazil Timebound" class="brand-logo">
+  </div>
+  <h3 class="mb-0 subtitulo-esquerdo">Arquivo histórico brasileiro do século XX</h3>
+</div>
+   </div>
+
  <div class="header-interactives">
     <nav aria-label="Navegação principal">
       <ul>
@@ -24,22 +87,84 @@
       </ul>
     </nav>
   
-  
       <div class="busca-site">
-        <input type="text" name="searchbar" id="busca" placeholder="Pesquisa..."></input>
-        <button type="button" id="btn-busca" aria-label="Buscar">🔎</button>
+        <input type="search" class="search-editorial" id="busca" placeholder="Pesquisar marco ou ano..." aria-label="pesquisar no acervo"></input>
       </div>
 
-      <div class = "header-actions">
-      <button class="btn-rounded" aria-label="Alternar Tema">🌙</button>
-      <button class="btn-rounded" aria-label="Perfil" href="./go-to-somewhere-else">👤</button>
-      <ion-icon name="sunny-outline" size="large"></ion-icon>
-    </div>
+    <div class="config-access"> <!-- parte destinada para configs e acessibildiade-->
+
+      <button class="btn-icon" type="button" data-bs-toggle="offcanvas" data-bs-target="#painelConfiguracoes" aria-controls="painelConfiguracoes" aria-label="Configurações e Acessibilidade" title="Configurações e Acessibilidade">
+      <ion-icon name="settings-outline" aria-hidden="true"></ion-icon>
+      </button>
+
+      <!--Aba lateral-->
+  <aside class="offcanvas offcanvas-end painel-editorial" tabindex="-1" id="painelConfiguracoes" aria-labelledby="tituloPainel">
+        <div class="offcanvas-header border-bottom">
+          <h2 class="offcanvas-title fs-5" id="tituloPainel">Preferências e Acesso</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Fechar painel"></button>
+        </div>
+
+  <div class="offcanvas-body d-flex flex-column gap-4">
+
+    <!--Login-->
+    <section aria-labelledby="sec-perfil">
+      <h3 id="sec-perfil" class="fs-6 text-uppercase fw-bold mb-2">Perfil do Pesquisador</h3>
+      <p class="small mb-2">Acesse sua conta para salvar marcos históricos e anotações.</p>
+      <button type="button" class="btn btn-carmesim w-100" data-bs-toggle="modal" data-bs-target="#modalLogin">
+        
+        <i class="bi-bi-person-circle-me-2" aria-hidden="true"></i>Entrar / Cadastrar
+      </button>
+    </section>
+
+    <hr class="my-0">
+
+    <!--tema-->
+    <section aria-labelledby="sec-tema">
+      <h3 id="sec-tema" class="fs-6 text-uppercase fw-bold mb-2">Tema de Leitura</h3>
+      <div class="btn-group w-100" role="group" aria-label="Seleção de tema">
+        <button type="button" class="btn btn-outline-editorial active" id="btnTemaClaro" aria-pressed="true">
+          <i class="bi bi-sun me-1" aria-hidden="true"></i> Claro
+        </button>
+        <button type="button" class="btn btn-outline-editorial" id="btnTemaEscuro" aria-pressed="false">
+          <i class="bi bi-moon-stars me-1" aria-hidden="true"></i> Escuro
+        </button>
+      </div>
+    </section>
+
+    <!--contraste-->
+    <section aria-labelledby="sec-contraste">
+      <h3 id="sec-contraste" class="fs-6 text-uppercase fw-bold mb-2">Contraste Visual (WCAG)</h3>
+      <div class="form-check form-switch">
+        <input class="form-check-input" type="checkbox" role="switch" id="switchAltoContraste">
+        <label class="form-check-label" for="switchAltoContraste">Ativar Modo Alto Contraste</label>
+      </div>
+    </section>
+
+    <!--acessibilidade-->
+    
+    <section aria-labelledby="sec-acessibilidade">
+  <div class="d-flex justify-content-between align-items-center mb-2">
+    <h3 id="sec-acessibilidade" class="fs-6 text-uppercase fw-bold mb-0">Tamanho da Fonte</h3>
+    <output id="indicadorFonte" class="indicador-fonte" aria-live="polite">100%</output>
+  </div>
+      
+      <div class="d-flex gap-4 w-100" role="group" aria-label="Controle de tamanho do texto">
+        <button type="button" class="btn btn-outline-editorial-ac" id="btnFonteDiminuir" aria-label="Diminuir fonte">A-</button>
+        <button type="button" class="btn btn-outline-editorial-ac" id="btnFontePadrao" aria-label="Tamanho de fonte padrão">Aa </button>
+        <button type="button" class="btn btn-outline-editorial-ac" id="btnFonteAumentar" aria-label="Aumentar fonte">A+</button>
+      </div>
+    </section>
+
+  </div>
+</aside>
+</div>
+
+
+
+</button>
   </div>
   </header>
 
-  <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
-<script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
 </body>
 
 </html>
