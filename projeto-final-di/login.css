@@ -1,70 +1,153 @@
 @import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap');
-    body {
-      margin: 0;
-      min-height: 100vh;
-      background-color: #EDE4D3;
-      background-image: url('assets/background.webp');
-      background-size: cover;
-      background-position: center;
-      background-repeat: no-repeat;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 24px 16px;
-      color: #1E1B18;
-      font-family: 'Merriweather', Georgia, serif;
-    }
-    .site-logo{
-        width: 72px;
-        height: 72px;
-        object-fit: contain;
-        margin-bottom: 12px;
-    }
-    .join-btn{
-        background: #991400;
-        background: linear-gradient(120deg, rgb(116, 33, 21) 0%, rgba(153, 20, 0, 1) 100%);
-        color:#EDE4D3;
-        cursor: pointer;
-        transition: 0.3s;
-        padding: 8px;
-        border-radius: 5px;
-        border-style: none;
-    }
-    .join-btn:hover{
-        background: linear-gradient(120deg, #6d251a, #3a0c05);
-        color: #EDE4D3;
-    }
-    .form-label {
-      margin: 0 0 20px;
-      font-size: 1.35rem;
-      font-weight: 500;
-      border-color: 1px solid #1E1B18;
-      font-family: 'Merriweather', Georgia, serif;
-      text-align: center;
-    }
 
-    .login-card {
-      width: 100%;
-      background-color: #F7F1E4;
-      border: 1px solid #1E1B18;
-      border-radius: 8px;
-      padding: 20px;
-      box-shadow: 0 8px 24px rgba(43, 33, 24, 0.12);
-    }
+* {
+  box-sizing: border-box;
+}
 
-    .form-check-input{
-      border: 1px solid #1E1B18;  
-    }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #EDE4D3;
+  background-image: url('assets/background.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  color: #1E1B18;
+  font-family: 'Merriweather', Georgia, serif;
+}
 
-    .login-card{
-        color: #F7F1E4;
-        border-radius: 8px;
-        padding: 20px;
-    }
+.aba-login {
+  width: 100%;
+  max-width: 340px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
 
-    .login-page-text{
-            color: #1E1B18;
-            font-size: 34px;
-            font-weight: 500px;
-            font-family: 'Merriweather', Georgia, serif;
-        }
+.texto {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.site-logo {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.login-page-text {
+  color: #1E1B18;
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin: 0;
+  font-family: 'Merriweather', Georgia, serif;
+}
+
+.login-card {
+  width: 100%;
+  background-color: #F7F1E4;
+  border: 1px solid #CBBBA0;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 8px 24px rgba(43, 33, 24, 0.12);
+}
+
+.senha-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.form-label {
+  margin: 0 0 6px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: #1E1B18;
+  text-align: left;
+  font-family: 'Merriweather', Georgia, serif;
+}
+
+.senha-header .form-label {
+  margin-bottom: 0;
+}
+
+.forgot-link {
+  font-size: 0.8rem;
+  color: #5C3A1E;
+  text-decoration: none;
+}
+
+.forgot-link:hover {
+  text-decoration: underline;
+}
+
+.form-control {
+  background-color: #FFFDF9;
+  border: 1px solid #B8A486;
+  color: #1E1B18;
+  font-size: 0.92rem;
+}
+
+.form-control:focus {
+  background-color: #FFFDF9;
+  color: #1E1B18;
+  border-color: #6E4726;
+  box-shadow: 0 0 0 2px rgba(110, 71, 38, 0.18);
+}
+
+.form-check-input {
+  border: 1px solid #8C775A;
+  background-color: #FFFDF9;
+}
+
+.form-check-input:checked {
+  background-color: #6E4726;
+  border-color: #6E4726;
+}
+
+.join-btn {
+  background: linear-gradient(120deg, rgb(116, 33, 21) 0%, rgba(153, 20, 0, 1) 100%);
+  color: #EDE4D3;
+  cursor: pointer;
+  transition: 0.25s ease;
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+}
+
+.join-btn:hover {
+  background: linear-gradient(120deg, #6d251a, #3a0c05);
+  color: #EDE4D3;
+}
+
+.login-footer {
+  width: 100%;
+  margin-top: 14px;
+  padding: 14px 16px;
+  text-align: center;
+  font-size: 0.88rem;
+  color: #1E1B18;
+  background-color: rgba(247, 241, 228, 0.88);
+  border: 1px solid #CBBBA0;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(43, 33, 24, 0.08);
+}
+
+.login-footer a {
+  color: #6E4726;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.login-footer a:hover {
+  text-decoration: underline;
+}
