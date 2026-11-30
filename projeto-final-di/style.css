@@ -32,3 +32,33 @@ h3 {
   color: var(--accent-crimson);
   font-weight: 500;
 }
+
+header {  
+  a {
+    color: #1E1B18;
+    text-decoration: none;
+  }
+  display: flex;
+  border-bottom: 1px solid #1E1B18;
+  padding: 6px;
+  color:#1E1B18;
+  gap: 5px;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: nowrap;
+  
+header-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    justify-content: space-between;
+  }
+  
+
+}
+nav ul{
+  display: flex;
+  gap: 16px;
+  white-space: nowrap;
+  list-style: none;
+}
