@@ -199,3 +199,41 @@ nav a{
   border-color:#99200e;
   background-color:#99200e;
 }
+
+.badge-editorial{
+  background-color:#C21A00;
+  color: #F7F1E4;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08rem;
+  text-transform: uppercase;
+  padding: 0.3rem 0.7rem;
+  border-radius: 2px;
+}
+
+@media(min-width: 992px){
+  .hero-editorial .col-lg-7{
+    padding-right: 2rem;
+    border-right: 1px solid #1E1B18;
+  }
+}
+
+.ficha-arquivo {
+  border: 1px solid #1E1B18;
+  background-color: rgba(30, 27, 24, 0.03);
+}
+
+.selo-arquivo {
+  border: 1px dashed #C21A00;
+  color: #C21A00;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 0.1rem 0.45rem;
+}
+
+.moldura-foto {
+  height: 180px;
+  border: 1px solid #1E1B18;
+  background-color: rgba(30, 27, 24, 0.06);
+}
