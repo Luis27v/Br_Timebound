@@ -233,7 +233,31 @@ nav a{
 }
 
 .moldura-foto {
-  height: 180px;
+  height: 190px;
   border: 1px solid #1E1B18;
   background-color: rgba(30, 27, 24, 0.06);
+  overflow: hidden;
+  cursor: zoom-in;
+  transition: opacity 0.2s ease;
+}
+
+.moldura-foto:hover,
+.moldura-foto:focus-visible {
+  opacity: 0.9;
+  outline: 2px solid #C21A00;
+  outline-offset: 2px;
+}
+
+.modal-editorial {
+  background-color: #F7F1E4;
+  color: #1E1B18;
+  border: 1px solid #1E1B18;
+  border-radius: 0;
+}
+
+@media (min-width: 992px) {
+  .hero-editorial .col-lg-7 {
+    padding-right: 2.5rem;
+    border-right: 1px solid #1E1B18;
+  }
 }

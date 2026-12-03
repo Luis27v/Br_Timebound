@@ -13,6 +13,7 @@
 
   <link rel = "stylesheet" href="projeto-final-di/fonts.css">
 
+  <script src="app.js" defer></script>
   <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
 <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
 
@@ -187,33 +188,220 @@
         </div>
 
 
-        <!--Ficha catalográfica-->
-        <div class="col-lg-5">
-          <article class="ficha-arquivo p-4">
+       <!-- Coluna Direita: Carrossel de 5 Fichas Catalográficas -->
+        <div class="col-lg-5 ps-lg-4">
+          <div id="carrosselFichas" class="carousel slide ficha-arquivo" data-bs-ride="false" aria-label="Destaques do acervo histórico">
+            
+            <div class="carousel-inner">
 
-            <div class="d-flex justify-content-between align-items-center border-bottom border-dark pb-2 mb-3">
-              <span class="small text-uppercase fw-bold">Ficha catalográfica • Nº 1888-RJ</span>
-              <span class="selo-arquivo">Destaque</span>
+              <!-- Ficha 1: Semana de Arte Moderna (1922) -->
+              <div class="carousel-item active p-4">
+                <article>
+                  <div class="d-flex justify-content-between align-items-center border-bottom border-dark pb-2 mb-3">
+                    <span class="small text-uppercase fw-bold">Ficha catalográfica • Nº 1922-SP</span>
+                    <span class="selo-arquivo">1 / 5</span>
+                  </div>
+
+                  <figure class="mb-3">
+                    <button type="button"
+                            class="moldura-foto w-100 p-0 mb-2 d-block"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalImagem"
+                            data-img-src="assets/carousel/modernistas.jpg"
+                            data-img-titulo="Ficha Nº 1922-SP • Semana de Arte Moderna"
+                            data-img-legenda="Capa do catálogo oficial da Semana de Arte Moderna ilustrada por Di Cavalcanti, Theatro Municipal de São Paulo, fevereiro de 1922."
+                            aria-label="Ampliar imagem da Semana de Arte Moderna de 1922">
+                      <img src="assets/carousel/modernistas.jpg"
+                           alt="Capa ilustrada do catálogo da Semana de Arte Moderna de 1922 em São Paulo"
+                           class="w-100 h-100 object-fit-cover">
+                    </button>
+                    <figcaption class="small">Theatro Municipal de São Paulo • Catálogo oficial (1922).</figcaption>
+                  </figure>
+
+                  <dl class="row small mb-0 pt-2 border-top border-dark">
+                    <dt class="col-4 text-uppercase">Período:</dt>
+                    <dd class="col-8 mb-1">Semana de Arte Moderna (1922)</dd>
+
+                    <dt class="col-4 text-uppercase">Registro:</dt>
+                    <dd class="col-8 mb-0">Impresso &amp; Manifesto Cultural</dd>
+                  </dl>
+                </article>
+              </div>
+
+              <!-- Ficha 2: Coluna Prestes (1925–1927) -->
+              <div class="carousel-item p-4">
+                <article>
+                  <div class="d-flex justify-content-between align-items-center border-bottom border-dark pb-2 mb-3">
+                    <span class="small text-uppercase fw-bold">Ficha catalográfica • Nº 1925-BR</span>
+                    <span class="selo-arquivo">2 / 5</span>
+                  </div>
+
+                  <figure class="mb-3">
+                    <button type="button"
+                            class="moldura-foto w-100 p-0 mb-2 d-block"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalImagem"
+                            data-img-src="assets/carousel/coluna-prestes.jpg"
+                            data-img-titulo="Ficha Nº 1925-BR • Coluna Prestes (Movimento Tenentista)"
+                            data-img-legenda="Estado-Maior da Coluna Miguel Costa-Prestes durante a marcha de 25 mil quilômetros pelo interior do Brasil em oposição à República Oligárquica, c. 1925–1927."
+                            aria-label="Ampliar fotografia histórica da Coluna Prestes">
+                      <img src="assets/carousel/coluna-prestes.jpg"
+                           alt="Integrantes do comando da Coluna Prestes posando durante a marcha pelo interior do Brasil"
+                           class="w-100 h-100 object-fit-cover">
+                    </button>
+                    <figcaption class="small">Fundo Movimento Tenentista • Marcha pelo interior (1925–1927).</figcaption>
+                  </figure>
+
+                  <dl class="row small mb-0 pt-2 border-top border-dark">
+                    <dt class="col-4 text-uppercase">Período:</dt>
+                    <dd class="col-8 mb-1">República Velha • Coluna Prestes (1925–1927)</dd>
+
+                    <dt class="col-4 text-uppercase">Registro:</dt>
+                    <dd class="col-8 mb-0">Fotografia &amp; Mapa de Rota</dd>
+                  </dl>
+                </article>
+              </div>
+
+              <!-- Ficha 3: Revolução Constitucionalista de 1932 -->
+              <div class="carousel-item p-4">
+                <article>
+                  <div class="d-flex justify-content-between align-items-center border-bottom border-dark pb-2 mb-3">
+                    <span class="small text-uppercase fw-bold">Ficha catalográfica • Nº 1932-SP</span>
+                    <span class="selo-arquivo">3 / 5</span>
+                  </div>
+
+                  <figure class="mb-3">
+                    <button type="button"
+                            class="moldura-foto w-100 p-0 mb-2 d-block"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalImagem"
+                            data-img-src="assets/carousel/mmdc-32.jpg"
+                            data-img-titulo="Ficha Nº 1932-SP • Revolução Constitucionalista"
+                            data-img-legenda="Cartaz de alistamento e mobilização cívica da Revolução Constitucionalista exigindo uma nova Constituição para o Brasil, São Paulo, 1932."
+                            aria-label="Ampliar cartaz da Revolução Constitucionalista de 1932">
+                      <img src="assets/carousel/mmdc-32.jpg"
+                           alt="Cartaz histórico de mobilização da Revolução Constitucionalista de 1932"
+                           class="w-100 h-100 object-fit-cover">
+                    </button>
+                    <figcaption class="small">Arquivo Público do Estado • Campanha cívica (1932).</figcaption>
+                  </figure>
+
+                  <dl class="row small mb-0 pt-2 border-top border-dark">
+                    <dt class="col-4 text-uppercase">Período:</dt>
+                    <dd class="col-8 mb-1">Revolução Constitucionalista (1932)</dd>
+
+                    <dt class="col-4 text-uppercase">Registro:</dt>
+                    <dd class="col-8 mb-0">Cartaz &amp; Documento Político</dd>
+                  </dl>
+                </article>
+              </div>
+
+              <!-- Ficha 4: Era Vargas Constitucional (1930–1938) -->
+              <div class="carousel-item p-4">
+                <article>
+                  <div class="d-flex justify-content-between align-items-center border-bottom border-dark pb-2 mb-3">
+                    <span class="small text-uppercase fw-bold">Ficha catalográfica • Nº 1934-RJ</span>
+                    <span class="selo-arquivo">4 / 5</span>
+                  </div>
+
+                  <figure class="mb-3">
+                    <button type="button"
+                            class="moldura-foto w-100 p-0 mb-2 d-block"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalImagem"
+                            data-img-src="assets/carousel/const-1934.png"
+                            data-img-titulo="Ficha Nº 1934-RJ • Era Vargas Constitucional"
+                            data-img-legenda="Promulgação da Constituição de 1934 pela Assembleia Nacional Constituinte, consagrando o voto feminino e leis trabalhistas, Rio de Janeiro."
+                            aria-label="Ampliar fotografia da Assembleia Constituinte de 1934">
+                      <img src="assets/carousel/const-1934.png"
+                           alt="Sessão da Assembleia Nacional Constituinte de 1934 no Rio de Janeiro"
+                           class="w-100 h-100 object-fit-cover">
+                    </button>
+                    <figcaption class="small">Arquivo Nacional • Assembleia Constituinte (1934).</figcaption>
+                  </figure>
+
+                  <dl class="row small mb-0 pt-2 border-top border-dark">
+                    <dt class="col-4 text-uppercase">Período:</dt>
+                    <dd class="col-8 mb-1">Era Vargas Constitucional (1930–1938)</dd>
+
+                    <dt class="col-4 text-uppercase">Registro:</dt>
+                    <dd class="col-8 mb-0">Texto Constitucional &amp; Foto</dd>
+                  </dl>
+                </article>
+              </div>
+
+              <!-- Ficha 5: Atos Institucionais — Ditadura Militar -->
+              <div class="carousel-item p-4">
+                <article>
+                  <div class="d-flex justify-content-between align-items-center border-bottom border-dark pb-2 mb-3">
+                    <span class="small text-uppercase fw-bold">Ficha catalográfica • Nº 1968-DF</span>
+                    <span class="selo-arquivo">5 / 5</span>
+                  </div>
+
+                  <figure class="mb-3">
+                    <button type="button"
+                            class="moldura-foto w-100 p-0 mb-2 d-block"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalImagem"
+                            data-img-src="assets/carousel/ai-5.jpg"
+                            data-img-titulo="Ficha Nº 1968-DF • Atos Institucionais (AI-1 ao AI-5)"
+                            data-img-legenda="Edição do Diário Oficial da União publicando o Ato Institucional nº 5 (AI-5), endurecendo o regime militar no Brasil em dezembro de 1968."
+                            aria-label="Ampliar documento dos Atos Institucionais da Ditadura Militar">
+                      <img src="assets/carousel/ai-5.jpg"
+                           alt="Página histórica do Diário Oficial com a publicação do Ato Institucional nº 5 em 1968"
+                           class="w-100 h-100 object-fit-cover">
+                    </button>
+                    <figcaption class="small">Diário Oficial da União • Decretos de Exceção (1964–1968).</figcaption>
+                  </figure>
+
+                  <dl class="row small mb-0 pt-2 border-top border-dark">
+                    <dt class="col-4 text-uppercase">Período:</dt>
+                    <dd class="col-8 mb-1">Ditadura Militar • Atos Institucionais</dd>
+
+                    <dt class="col-4 text-uppercase">Registro:</dt>
+                    <dd class="col-8 mb-0">Decreto Oficial &amp; Imprensa</dd>
+                  </dl>
+                </article>
+              </div>
+
             </div>
 
-            <figure class="mb-3">
-              <div class="moldura-foto mb-2 d-flex align-items-center justify-content-center">
-                <span class="small text-uppercase fw-bold">Descrição foto</span>
-              </div>
-              <figcaption class="small">pipipi popopo</figcaption>
-            </figure>
+            <!-- Barra de Navegação das Fichas -->
+            <div class="d-flex justify-content-between align-items-center border-top border-dark px-4 py-2">
+              <button class="btn btn-sm btn-outline-editorial" type="button" data-bs-target="#carrosselFichas" data-bs-slide="prev" aria-label="Ficha anterior">
+                &larr; Anterior
+              </button>
+              <span class="small text-uppercase fw-bold">Clique na foto para ampliar</span>
+              <button class="btn btn-sm btn-outline-editorial" type="button" data-bs-target="#carrosselFichas" data-bs-slide="next" aria-label="Próxima ficha">
+                Próxima &rarr;
+              </button>
+            </div>
 
-            <dl class="row small mb-0 pt-2 border-top border-dark">
-              <dt class="col-4 text-uppercase">Período:</dt>
-              <dd class="col-8 mb-1">...</dd>
-
-              <dt class="col-4 text-uppercase">Registro:</dt>
-              <dd class="col-8 mb-0">...</dd>
-            </dl>
-
-          </article>
+          </div>
         </div>
 
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal de Ampliação de Documento/Fotografia -->
+  <div class="modal fade" id="modalImagem" tabindex="-1" aria-labelledby="modalImagemTitulo" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content modal-editorial">
+        <div class="modal-header border-bottom border-dark">
+          <h3 class="modal-title fs-6 text-uppercase fw-bold" id="modalImagemTitulo">Documento Histórico</h3>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar ampliação"></button>
+        </div>
+        <div class="modal-body p-4 text-center">
+          <img id="modalImagemFoto" src="" alt="" class="img-fluid border border-dark mb-3">
+          <p id="modalImagemLegenda" class="small text-start mb-0"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+          </div>
+        </div>
       </div>
     </section>
   </main>
