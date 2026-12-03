@@ -261,3 +261,7 @@ nav a{
     border-right: 1px solid #1E1B18;
   }
 }
+
+.hero-editorial{
+  border-bottom: #1E1B18 1px solid;
+}

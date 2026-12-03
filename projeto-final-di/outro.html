@@ -18,6 +18,7 @@
 <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
 
 </head>
+
 <body>
 
   <header>
@@ -167,7 +168,8 @@
   </header>
 
   <main id="conteudo-principal" class="container py-5">
-    <section class="hero-editorial">
+
+    <section class="hero-editorial py-4">
       <div class="row g-4 align-items-center">
 
         <div class="col-lg-7">
@@ -188,7 +190,7 @@
         </div>
 
 
-       <!-- Coluna Direita: Carrossel de 5 Fichas Catalográficas -->
+       <!-- Carrossel de fichas catalográficas -->
         <div class="col-lg-5 ps-lg-4">
           <div id="carrosselFichas" class="carousel slide ficha-arquivo" data-bs-ride="false" aria-label="Destaques do acervo histórico">
             
@@ -382,9 +384,12 @@
 
       </div>
     </section>
+
+    <div class="container pb-3 border-bottom"></div>
+    
   </main>
 
-  <!-- Modal de Ampliação de Documento/Fotografia -->
+  <!-- Carrossel de apresentação -->
   <div class="modal fade" id="modalImagem" tabindex="-1" aria-labelledby="modalImagemTitulo" aria-hidden="true">
     <div class="modal-dialog modal-lg modal-dialog-centered">
       <div class="modal-content modal-editorial">
@@ -399,6 +404,55 @@
       </div>
     </div>
   </div>
+
+   <section class="period-bar w-100 py-3 pb-5">
+    <h2 class="text-center mb-0"></h2>
+  <div class="container">
+    <nav aria-label="Navegação dos períodos">
+      <ul class="d-flex flex-wrap justify-content-center gap-2 gap-md-3 list-unstyled m-0 p-0">
+        <li class="flex-fill text-center">
+
+          <a href="/" class="header-btn d-flex flex-column align-items-center justify-content-center gap-1 h-100 text-decoration-none">
+          <span class="fw-semibold">Fim do Império</span>
+          <span class="small opacity-75 text-nowrap">1888 • 1889</span>
+          </a>
+
+        </li>
+        <li class="flex-fill text-center">
+          <a href="/" class="header-btn d-flex flex-column align-items-center justify-content-center gap-1 h-100 text-decoration-none">
+          <span class="fw-semibold">Velha República</span>
+          <span class="small opacity-75 text-nowrap">1889 • 1930</span>
+          </a>
+        </li>
+        <li class="flex-fill text-center">
+          <a href="/" class="header-btn d-flex flex-column align-items-center justify-content-center gap-1 h-100 text-decoration-none">
+          <span class="fw-semibold">Era Vargas</span>
+          <span class="small opacity-75 text-nowrap">1930 • 1945</span>
+          </a>
+        </li>
+        <li class="flex-fill text-center">
+          <a href="/" class="header-btn d-flex flex-column align-items-center justify-content-center gap-1 h-100 text-decoration-none">
+          <span class="fw-semibold">República Populista</span>
+          <span class="small opacity-75 text-nowrap">1945 • 1964</span>
+          </a>
+        </li>
+        <li class="flex-fill text-center">
+          <a href="/" class="header-btn d-flex flex-column align-items-center justify-content-center gap-1 h-100 text-decoration-none">
+          <span class="fw-semibold">Regime militar</span>
+          <span class="small opacity-75 text-nowrap">1964 • 1985</span>
+          </a>
+        </li>
+        <li class="flex-fill text-center">
+          <a href="/" class="header-btn d-flex flex-column align-items-center justify-content-center gap-1 h-100 text-decoration-none">
+          <span class="fw-semibold">Sexta República</span>
+          <span class="small opacity-75 text-nowrap">1985 • Presente</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</section>
+    
 
           </div>
         </div>
