@@ -1,20 +1,28 @@
 @import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap');
 
 :root {
+  /* Tema Claro */
   --bg-parchment: #F7F1E4;
   --bg-surface-alt: #EDE4D3;
   --text-primary: #1E1B18;
   --text-muted: #575049;
   --accent-crimson: #C21A00;
   --accent-hover: #991400;
+  --btn-bg: #99200e;
+  --btn-text: #EDE4D3;
+  --border-color: #1E1B18;
+  --card-bg: rgba(30, 27, 24, 0.03);
 
-  --font: var(font-family: 'Merriweather', Georgia, serif;);
+  --font: 'Merriweather', Georgia, serif;
   --bs-body-bg: var(--bg-parchment);
   --bs-body-color: var(--text-primary);
+  --bs-border-color: var(--border-color);
   --bs-primary: var(--accent-crimson);
   --bs-link-color: var(--accent-crimson);
   --bs-link-hover-color: var(--accent-hover);
 }
+
+
 
 body {
   background-color: var(--bg-parchment);
