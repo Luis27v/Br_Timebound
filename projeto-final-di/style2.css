@@ -22,7 +22,19 @@
   --bs-link-hover-color: var(--accent-hover);
 }
 
-
+/* Tema Escuro (Leitura Noturna Editorial) */
+[data-tema="escuro"] {
+  --bg-parchment: #161412;
+  --bg-surface-alt: #221F1C;
+  --text-primary: #EFECE6;
+  --text-muted: #B8B0A4;
+  --accent-crimson: #FF6B57; /* Mais claro para manter contraste > 4.5:1 no fundo escuro */
+  --accent-hover: #FF8D7D;
+  --btn-bg: #B82914;
+  --btn-text: #FFFFFF;
+  --border-color: #5C544B;
+  --card-bg: rgba(255, 255, 255, 0.04);
+}
 
 body {
   background-color: var(--bg-parchment);
