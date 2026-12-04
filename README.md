@@ -5,7 +5,7 @@ Aplicação web educacional desenvolvida como projeto final de Desenvolvimento W
 
 ## Sobre o Projeto
 
-O portal foi concebido para unir rigor historiográfico (embasado em fontes primárias e acervos de universidades como USP e UnB) a boas práticas modernas de engenharia de interfaces. A navegação segue uma abordagem **Mobile-First**, com arquitetura modular leve e conformidade com os critérios de acessibilidade da **WCAG 2.1**.
+O portal foi concebido para unir rigor historiográfico (embasado em fontes primárias e acervos de universidades como USP e UnB) a boas práticas modernas de desenvolvimento de interfaces. A navegação segue uma abordagem focada na **usabildade**, com arquitetura modular leve e conformidade com os critérios de acessibilidade da **WCAG 2.1**.
 
 ## Funcionalidades Implementadas
 
