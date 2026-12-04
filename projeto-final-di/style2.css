@@ -36,6 +36,20 @@
   --card-bg: rgba(255, 255, 255, 0.04);
 }
 
+/* Modo Alto Contraste */
+[data-tema="alto-contraste"] {
+  --bg-parchment: #000000;
+  --bg-surface-alt: #000000;
+  --text-primary: #FFFFFF;
+  --text-muted: #FFFF00;
+  --accent-crimson: #FFFF00; /* Amarelo puro sobre preto = contraste máximo */
+  --accent-hover: #00FFFF;
+  --btn-bg: #FFFF00;
+  --btn-text: #000000;
+  --border-color: #FFFFFF;
+  --card-bg: #000000;
+}
+
 body {
   background-color: var(--bg-parchment);
   color: var(--text-primary);
