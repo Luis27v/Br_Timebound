@@ -54,4 +54,4 @@ A paleta segue a proporção **60-30-10** com estética editorial de papel e tin
 **⚠️Disclaimer**: A página ainda se encontra em desenvolvimento e constante evolução e atualização, a estrutura de pastas ainda não remete a versão do projeto finalizado.
 
 ---
-*"Um povo que não conhece sua história está condenado a repetir seus erros sem sequer compreender por que os comete"*  — Edmund Burke
+** *"Um povo que não conhece sua história está condenado a repetir seus erros sem sequer compreender por que os comete"*  — Edmund Burke
