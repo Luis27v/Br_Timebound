@@ -51,4 +51,4 @@ A paleta segue a proporção **60-30-10** com estética editorial de papel e tin
 └── README.md           # Documentação do projeto
 
 ````
-Disclaimer: A página ainda se encontra em desenvolvimento e constante evolução e atualização, a estrutura de pastas ainda não remete a versão do projeto finalizado.
+**⚠️Disclaimer**: A página ainda se encontra em desenvolvimento e constante evolução e atualização, a estrutura de pastas ainda não remete a versão do projeto finalizado.
